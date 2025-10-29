@@ -1,0 +1,9 @@
+const path = require('path');
+
+module.exports = {
+// Указываем CLI, где искать папку с миграциями (теперь она в корне!)
+'migrations-path': path.resolve(__dirname, 'migrations'), 
+ 
+// Указываем CLI, где находится его конфигурационный файл
+'config': path.resolve(__dirname, 'config', 'config.js'), 
+};
